@@ -1,19 +1,27 @@
-# <p align="center">🎄 Advent of Code 2026 🎄</p>
+<h1 align="center">🎄 Advent of Code 2026</h1>
 
-### Solutions in TinyAPL
+<p align="center">
+  Solutions in <a href="https://beta.tinyapl.rubenverg.com/">TinyAPL</a>
+</p>
 
-|  Day  |   A   |   B   | Solution Link |                                    Video Link                                     |
-| :---: | :---: | :---: | :-------------: | :-----------------------------------------------: | 
-|   1   |   ✅   |   ✅   |[ArrayBox.dev](https://arraybox.dev/#OuNv) | [Advent of Code 2026 in TinyAPL Day 1!](https://www.youtube.com/watch?v=BlNgUoj-T7o)  |
+<p align="center">
+  <a href="https://codereport.github.io/Advent-of-Code-2026/">View site</a>
+  · <a href="https://arraybox.dev/#OuNv">Open in ArrayBox</a>
+  · <a href="https://www.youtube.com/watch?v=BlNgUoj-T7o">Watch Day 1</a>
+</p>
 
-### Static site
+<p align="center">
+  <a href="https://codereport.github.io/Advent-of-Code-2026/#day-1">
+    <img src="assets/readme-preview.png" width="960" alt="Day 01 · Both parts complete. TinyAPL solutions with ArrayBox syntax highlighting. Click to view the site.">
+  </a>
+</p>
 
-An [ArrayBox](https://arraybox.dev/)-inspired solution viewer with TinyAPL syntax highlighting, a local APL font, copyable code, and links to the playground and walkthroughs. Plain HTML, CSS, and JavaScript; no build or dependencies.
+<details>
+<summary>Day 01 · ★★ · Copy solution</summary>
 
-For GitHub Pages, select **Deploy from a branch**, then **main** and **/ (root)** in the repository's **Settings → Pages**. The site uses relative asset paths and includes `.nojekyll`.
+```apl
+⦅×/3↑⍒∘⋵⦆     ⍝ Part 1
+⦅×/3↑·⍋∞@0∘⋵⦆ ⍝ Part 2
+```
 
-To preview locally, run `python -m http.server 8000` from this directory, then open <http://localhost:8000>.
-
-To add a solution, duplicate the `<article class="solution">` in `index.html`, then update its day, unique IDs, completion status, date, code, and links. Put plain TinyAPL inside `<code class="tinyapl">`; `site.js` highlights it automatically. Escape HTML-sensitive characters as `&lt;`, `&gt;`, and `&amp;`. The code remains readable without JavaScript.
-
-Asset sources and licenses are listed in [assets/README.md](assets/README.md).
+</details>
