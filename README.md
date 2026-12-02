@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://codereport.github.io/Advent-of-Code-2026/">View site</a>
-  · <a href="https://arraybox.dev/#OuNv">Day 1 in ArrayBox</a>
-  · <a href="https://arraybox.dev/#oBB1">Day 2 in ArrayBox</a>
+  · <a href="https://arraybox.dev/?aoc=1&amp;year=2026&amp;day=1&amp;part=2&amp;bg=snow#jstS">Day 1 in ArrayBox</a>
+  · <a href="https://arraybox.dev/?aoc=1&amp;year=2026&amp;day=2&amp;part=2&amp;bg=snow#sJWB">Day 2 in ArrayBox</a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 ⦅×/3↑·⍋∞@0∘⋵⦆ ⍝ Part 2
 ```
 
-[Open in ArrayBox](https://arraybox.dev/#OuNv) · [Watch walkthrough](https://www.youtube.com/watch?v=BlNgUoj-T7o)
+[Open in ArrayBox](https://arraybox.dev/?aoc=1&year=2026&day=1&part=2&bg=snow#jstS) · [Watch walkthrough](https://www.youtube.com/watch?v=BlNgUoj-T7o)
 
 </details>
 
@@ -43,6 +43,6 @@ P1  ← ⦅+/6-6|·-⌺0⍪s∘⍳⦆ ⍝ Part 1
 P2  ← P1∘⦅t⋵⌿⊣⦆        ⍝ Part 2
 ```
 
-[Open in ArrayBox](https://arraybox.dev/#oBB1)
+[Open in ArrayBox](https://arraybox.dev/?aoc=1&year=2026&day=2&part=2&bg=snow#sJWB)
 
 </details>
