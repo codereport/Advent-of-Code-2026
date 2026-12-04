@@ -43,6 +43,6 @@ P1  ← ⦅+/6-6|·-⌺0⍪s∘⍳⦆ ⍝ Part 1
 P2  ← P1∘⦅t⋵⌿⊣⦆        ⍝ Part 2
 ```
 
-[Open in ArrayBox](https://arraybox.dev/?aoc=1&year=2026&day=2&part=2&bg=snow#sJWB)
+[Open in ArrayBox](https://arraybox.dev/?aoc=1&year=2026&day=2&part=2&bg=snow#sJWB) · [Watch walkthrough](https://www.youtube.com/watch?v=Jpwa1O3isIo)
 
 </details>
